@@ -1,0 +1,165 @@
+:root{
+    --bg: #e9edf5;
+    --card-grad-1: #00feba;
+    --card-grad-2: #5b548a;
+    --card-text: #fff;
+    --input-bg: #ebfffc;
+    --input-text: #555;
+    --btn-bg: #ffffff;
+    --btn-text: #222;
+}
+
+[data-theme="dark"]{
+    --bg: #10121a;
+    --card-grad-1: #0f3d3e;
+    --card-grad-2: #1b1b2f;
+    --card-text: #f1f1f1;
+    --input-bg: #1e2230;
+    --input-text: #e6e6e6;
+    --btn-bg: #2a2f42;
+    --btn-text: #f1f1f1;
+}
+
+*{ box-sizing: border-box; }
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    background: var(--bg);
+    transition: background 0.3s ease;
+    padding: 20px;
+   
+}
+
+.card{
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    background: linear-gradient(135deg, var(--card-grad-1), var(--card-grad-2));
+    color: var(--card-text);
+    border-radius: 20px;
+    text-align: center;
+    padding: 40px 30px 30px;
+    transition: background 0.3s ease;
+}
+
+#themeBtn{
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+.search input{
+    border: 0;
+    outline: 0;
+    background: var(--input-bg);
+    color: var(--input-text);
+    padding: 10px 20px;
+    height: 55px;
+    flex: 1;
+    margin-right: 12px;
+    font-size: 16px;
+    border-radius: 30px;
+}
+
+.search button{
+    border: 0;
+    outline: 0;
+    background: var(--input-bg);
+    border-radius: 50%;
+    width: 55px;
+    height: 55px;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--input-text);
+}
+
+.search button:hover{
+    filter: brightness(0.92);
+}
+
+.error{
+    display: none;
+    margin-top: 20px;
+    font-size: 15px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.weather{
+    display: none;
+}
+
+.weather-icon{
+    width: 130px;
+    margin-top: 20px;
+}
+
+.weather h1.temp{
+    font-size: 64px;
+    font-weight: 500;
+    margin: 10px 0 0;
+}
+
+.weather h2.city{
+    font-size: 32px;
+    font-weight: 400;
+    margin: 5px 0 0;
+}
+
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+    margin-top: 30px;
+}
+
+.col{
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: 10px;
+}
+
+.col .icon{
+    font-size: 32px;
+}
+
+.col p{
+    margin: 0;
+}
+
+.col .value{
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.col .label{
+    font-size: 13px;
+    opacity: 0.85;
+}
